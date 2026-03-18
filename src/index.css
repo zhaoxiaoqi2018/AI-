@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+
+  /* Custom Colors from Design System */
+  --color-surface: #0b1326;
+  --color-surface-bright: #31394d;
+  --color-surface-dim: #0b1326;
+  --color-surface-variant: #2d3449;
+  --color-surface-container-lowest: #060e20;
+  --color-surface-container-low: #131b2e;
+  --color-surface-container: #171f33;
+  --color-surface-container-high: #222a3d;
+  --color-surface-container-highest: #2d3449;
+
+  --color-primary: #b6c4ff;
+  --color-on-primary: #002780;
+  --color-primary-container: #2962ff;
+  --color-on-primary-container: #f7f5ff;
+
+  --color-secondary: #b7c8e1;
+  --color-on-secondary: #213145;
+  --color-secondary-container: #3a4a5f;
+  --color-on-secondary-container: #a9bad3;
+
+  --color-tertiary: #3cd7ff;
+  --color-on-tertiary: #003642;
+  --color-tertiary-container: #007b95;
+  --color-on-tertiary-container: #e9f8ff;
+
+  --color-on-surface: #dae2fd;
+  --color-on-surface-variant: #c3c5d8;
+  --color-outline: #8d90a2;
+  --color-outline-variant: #434656;
+
+  --color-error: #ffb4ab;
+  --color-on-error: #690005;
+  --color-error-container: #93000a;
+  --color-on-error-container: #ffdad6;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body selection:bg-primary/30;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-surface-bright/60 backdrop-blur-xl border border-white/5;
+  }
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary to-tertiary bg-clip-text text-transparent;
+  }
+}
